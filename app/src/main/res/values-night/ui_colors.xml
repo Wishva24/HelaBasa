@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ui_bg">#15161B</color>
+    <color name="ui_card">#1F2128</color>
+    <color name="ui_border">#2E313B</color>
+    <color name="ui_text">#ECE9E1</color>
+    <color name="ui_text_2">#A0A4B2</color>
+    <color name="ui_accent">#9DB4F0</color>
+    <color name="ui_on_accent">#11151F</color>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ This file is part of HelaBasa.
+  ~ HelaBasa is based on Sithakuru (Copyright (C) 2021 Kasun) and other GPL-3.0 projects, see README.md.
+  ~
+  ~ HelaBasa is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, version 3.
+  ~
+  ~ HelaBasa is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with HelaBasa.  If not, see <https://www.gnu.org/licenses/>.
+  ~
+  -->
+
+<input-method xmlns:android="http://schemas.android.com/apk/res/android">
+    <subtype android:imeSubtypeMode="keyboard" />
+</input-method>

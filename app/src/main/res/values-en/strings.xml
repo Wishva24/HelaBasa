@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="enable_help_step_2">2. Turn on the keyboard named \'%s\'.</string>
+    <string name="info">About</string>
+    <string name="description_text">A free Sinhala keyboard.</string>
+    <string name="foss_text">This is free and open-source software.</string>
+    <string name="source_label">Source:</string>
+    <string name="license_label">License:</string>
+    <string name="wijesekara">Wijesekara</string>
+    <string name="singlish">Singlish</string>
+    <string name="keyboard_help">Keyboard help</string>
+    <string name="dialog_exit">Close</string>
+    <string name="theme_label">Theme</string>
+    <string name="accent_label">Accent colour</string>
+    <string name="one_handed_label">One-handed mode</string>
+    <string name="emoji_hint">Tap 😀 on the top bar for emoji; use 🔍 there to search. Latest emoji show on the first tab and in a row above the keys (if the bar is hidden, long-press the \"#!\" key).</string>
+    <string name="privacy_header">Privacy</string>
+    <string name="privacy_note">This app has no internet permission. What you type never leaves your phone and no typing history is saved. Clipboard history stays in memory only; just the clips you pin and (if you allow) your recent emoji are saved on the phone.</string>
+    <string name="english_credential">English keyboard in password, e-mail and web-address fields</string>
+    <string name="secure_window">Hide the keyboard from screenshots and screen recordings</string>
+    <string name="backup_header">Settings backup</string>
+    <string name="backup_note">Saves settings only (never what you typed) to a file.</string>
+    <string name="export_settings">Export settings</string>
+    <string name="import_settings">Import settings</string>
+    <string name="export_done">Settings saved.</string>
+    <string name="import_done">Settings imported.</string>
+    <string name="import_failed">This is not a valid HelaBasa settings file.</string>
+    <string name="show_toolbar">Top toolbar (clipboard, emoji)</string>
+    <string name="clipboard_history">Clipboard history</string>
+    <string name="clipboard_empty">Nothing copied yet</string>
+    <string name="clipboard_clear">Delete unpinned</string>
+    <string name="filled_keys">Modern look (filled, rounded keys)</string>
+    <string name="emoji_search_hint">Search emoji (English words)</string>
+    <string name="recent_emoji">Remember recently used emoji (emoji only, on this phone)</string>
+    <string name="emoji_recent_empty">No recent emoji</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_switch_keyboard">Switch keyboard</string>
+    <string name="settings_subtitle">A simple, private Sinhala keyboard</string>
+    <string name="number_row_always">Always show the number row</string>
+    <string name="number_row_hint">When off, the number row is hidden and only shows on the symbols page (#!). The Wijesekara layout always shows it, because its keys hold letters.</string>
+    <string name="recent_emoji_row">Row of recently used emoji above the keys</string>
+    <string name="cat_layouts">Keyboard layouts</string>
+    <string name="cat_layouts_sub">English, Wijesekara, Singlish</string>
+    <string name="cat_appearance">Appearance</string>
+    <string name="cat_appearance_sub">Theme, colours, height, text size</string>
+    <string name="cat_typing">Typing and keys</string>
+    <string name="cat_typing_sub">Number row, swipes and typing options</string>
+    <string name="cat_extras">Toolbar, emoji and clipboard</string>
+    <string name="cat_extras_sub">Top bar, recent emoji, clipboard history</string>
+    <string name="cat_privacy_sub">Password fields, screenshots</string>
+    <string name="cat_backup_sub">Save to or restore from a file</string>
+    <string name="cat_language">Language</string>
+    <string name="cat_language_sub">Sinhala / English</string>
+    <string name="cat_help_sub">See how the keys work</string>
+    <string name="app_language_label">App language</string>
+    <string name="app_language_note">Only changes the language of this settings page.</string>
+    <string name="key_borders">Key borders</string>
+    <string name="sinhala_labels">Sinhala letters on keys (Wijesekara)</string>
+    <string name="height_label">Height</string>
+    <string name="text_size_label">Text size</string>
+    <string name="swipe_erase">Swipe to erase</string>
+    <string name="swipe_cursor">Swipe to move the cursor</string>
+    <string name="enable_title">HelaBasa is not turned on.</string>
+    <string name="enable_step_1">1. Tap the button below to open your phone\'s keyboard settings.</string>
+    <string name="enable_note">Read any warning that appears. To turn on HelaBasa, tap \'OK\' on them.</string>
+    <string name="enable_step_3">3. Press the phone\'s back button to leave that page.</string>
+    <string name="enable_button_text">Open keyboard settings</string>
+    <string name="select_title">HelaBasa is on, but not selected.</string>
+    <string name="select_step_1">1. Tap the button below to open the keyboard list.</string>
+    <string name="select_step_2">2. Tap \'HelaBasa\' in that list.</string>
+    <string name="select_button_text">Open the keyboard list</string>
+    <string-array name="theme_options">
+        <item>Follow system</item>
+        <item>Light</item>
+        <item>Dark</item>
+        <item>Black (AMOLED)</item>
+    </string-array>
+    <string-array name="one_handed_options">
+        <item>Off</item>
+        <item>Left</item>
+        <item>Right</item>
+    </string-array>
+    <string-array name="language_options">
+        <item>සිංහල</item>
+        <item>English</item>
+        <item>Follow system</item>
+    </string-array>
+
+    <string name="keyboard_theme_label">Keyboard colour theme</string>
+    <string name="custom_colors_button">Choose colours</string>
+    <string name="custom_colors_title">Custom colours</string>
+    <string name="custom_top">Top colour (#RRGGBB)</string>
+    <string name="custom_bottom">Bottom colour (#RRGGBB)</string>
+    <string name="invalid_color">Not a valid colour code. Example: #1A2B3C</string>
+    <string-array name="keyboard_theme_options">
+        <item>Standard (uses the theme above)</item>
+        <item>Ocean</item>
+        <item>Sunset</item>
+        <item>Forest</item>
+        <item>Royal purple</item>
+        <item>Rose</item>
+        <item>Mint</item>
+        <item>Midnight</item>
+        <item>Sky</item>
+        <item>Candy</item>
+        <item>Fire</item>
+        <item>Lavender</item>
+        <item>Slate</item>
+        <item>Custom colours</item>
+    </string-array>
+    <string name="background_label">Background picture</string>
+    <string name="background_none">No picture chosen</string>
+    <string name="background_set">Your picture is in use (kept on this phone only)</string>
+    <string name="background_choose">Choose a picture</string>
+    <string name="background_remove">Remove picture</string>
+    <string name="background_dim">Darken (keeps the letters readable)</string>
+    <string name="background_failed">Could not read that picture.</string>
+    <string name="key_gap_label">Gap between keys</string>
+    <string-array name="key_gap_options">
+        <item>None</item>
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+        <item>Extra large</item>
+    </string-array>
+    <string name="clip_pin">Pin</string>
+    <string name="clip_unpin">Unpin</string>
+    <string name="clip_delete">Delete</string>
+</resources>

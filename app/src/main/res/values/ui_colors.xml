@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings page: warm paper, white cards, deep indigo accent -->
+    <color name="ui_bg">#F5F2EB</color>
+    <color name="ui_card">#FFFFFF</color>
+    <color name="ui_border">#E3DED2</color>
+    <color name="ui_text">#1F2430</color>
+    <color name="ui_text_2">#6B7080</color>
+    <color name="ui_accent">#2F4B8A</color>
+    <color name="ui_on_accent">#FFFFFF</color>
+</resources>

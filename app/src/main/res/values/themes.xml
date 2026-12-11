@@ -1,0 +1,171 @@
+<!--
+  ~ This file is part of HelaBasa.
+  ~ HelaBasa is based on Sithakuru (Copyright (C) 2021 Kasun) and other GPL-3.0 projects, see README.md.
+  ~
+  ~ HelaBasa is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, version 3.
+  ~
+  ~ HelaBasa is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with HelaBasa.  If not, see <https://www.gnu.org/licenses/>.
+  ~
+  -->
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <attr name="isLight" format="boolean" />
+    <attr name="background" format="reference" />
+    <attr name="accent" format="reference" />
+    <attr name="foreground" format="reference" />
+    <attr name="foreground_2" format="reference" />
+    <attr name="border" format="reference" />
+    <attr name="keyPressed" format="reference" />
+    <attr name="keyFill" format="reference" />
+    <attr name="keyEdge" format="reference" />
+    <!-- gaps around each key (see the KeyGap styles) -->
+    <attr name="keyGapH" format="dimension" />
+    <attr name="keyGapA" format="dimension" />
+    <attr name="keyGapB" format="dimension" />
+    <attr name="keyGapC" format="dimension" />
+    <attr name="keyGapD" format="dimension" />
+
+    <!-- Shared by every keyboard theme. Plain keys have no fill and no edge; the palettes below add the colours. -->
+    <style name="HelaBasa" parent="android:Theme.DeviceDefault">
+        <item name="keyGapH">2dp</item>
+        <item name="keyGapA">2dp</item>
+        <item name="keyGapB">3dp</item>
+        <item name="keyGapC">1dp</item>
+        <item name="keyGapD">3dp</item>
+        <item name="keyFill">@android:color/transparent</item>
+        <item name="keyEdge">@android:color/transparent</item>
+        <item name="keyPressed">?attr/foreground_2</item>
+        <item name="android:windowBackground">?attr/background</item>
+        <item name="android:textColor">?attr/foreground</item>
+        <item name="android:colorAccent">?attr/accent</item>
+        <item name="android:statusBarColor">?attr/background</item>
+        <item name="android:navigationBarColor">?attr/background</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">?attr/isLight</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">?attr/isLight</item>
+        <item name="android:isLightTheme" tools:targetApi="q">?attr/isLight</item>
+    </style>
+
+    <!-- The three palettes: light, dark and pure black (for OLED screens) -->
+    <style name="KeyboardLight" parent="HelaBasa">
+        <item name="isLight">true</item>
+        <item name="background">@color/light_1</item>
+        <item name="foreground">@color/night_1</item>
+        <item name="foreground_2">@color/light_2</item>
+        <item name="accent">@color/blue</item>
+        <item name="border">@color/light_2</item>
+    </style>
+
+    <style name="KeyboardDark" parent="HelaBasa">
+        <item name="isLight">false</item>
+        <item name="background">@color/night_1</item>
+        <item name="foreground">@color/light_1</item>
+        <item name="foreground_2">@color/night_2</item>
+        <item name="accent">@color/yellow</item>
+        <item name="border">@color/night_2</item>
+    </style>
+
+    <style name="KeyboardBlack" parent="KeyboardDark">
+        <item name="background">@color/black</item>
+        <item name="foreground_2">@color/amoled_2</item>
+        <item name="border">@color/amoled_2</item>
+    </style>
+
+    <!-- Applied on top of a palette to hide the thin outline around each key -->
+    <style name="NoKeyBorders">
+        <item name="border">?attr/background</item>
+    </style>
+
+    <!-- Filled-key overlays, applied on top of a theme when "filled keys" is on -->
+    <style name="FilledLight">
+        <item name="background">@color/soft_light_bg</item>
+        <item name="keyFill">@color/soft_light_key</item>
+        <item name="keyEdge">@color/soft_light_edge</item>
+        <item name="border">@color/soft_light_top</item>
+        <item name="keyPressed">@color/soft_light_pressed</item>
+    </style>
+    <style name="FilledNight">
+        <item name="background">@color/soft_night_bg</item>
+        <item name="keyFill">@color/soft_night_key</item>
+        <item name="keyEdge">@color/soft_night_edge</item>
+        <item name="border">@color/soft_night_top</item>
+        <item name="keyPressed">@color/soft_night_pressed</item>
+    </style>
+    <style name="FilledBlack">
+        <item name="background">@color/soft_black_bg</item>
+        <item name="keyFill">@color/soft_black_key</item>
+        <item name="keyEdge">@color/soft_black_edge</item>
+        <item name="border">@color/soft_black_top</item>
+        <item name="keyPressed">@color/soft_black_pressed</item>
+    </style>
+
+    <!-- Colour / gradient themes: the gradient is drawn behind the keys, so the keys are see-through tiles -->
+    <style name="GlassDark">
+        <item name="background">@android:color/transparent</item>
+        <item name="keyFill">@color/glassdark_keyfill</item>
+        <item name="keyEdge">@color/glassdark_keyedge</item>
+        <item name="border">@color/glassdark_border</item>
+        <item name="keyPressed">@color/glassdark_keypressed</item>
+        <item name="foreground_2">@color/glassdark_foreground_2</item>
+    </style>
+    <style name="GlassLight">
+        <item name="background">@android:color/transparent</item>
+        <item name="keyFill">@color/glasslight_keyfill</item>
+        <item name="keyEdge">@color/glasslight_keyedge</item>
+        <item name="border">@color/glasslight_border</item>
+        <item name="keyPressed">@color/glasslight_keypressed</item>
+        <item name="foreground_2">@color/glasslight_foreground_2</item>
+    </style>
+
+    <!-- Gap between keys: 0 = none ... 4 = extra large (2 is the usual look) -->
+    <style name="KeyGap0">
+        <item name="keyGapH">0dp</item>
+        <item name="keyGapA">0dp</item>
+        <item name="keyGapB">1dp</item>
+        <item name="keyGapC">0dp</item>
+        <item name="keyGapD">2dp</item>
+    </style>
+    <style name="KeyGap1">
+        <item name="keyGapH">1dp</item>
+        <item name="keyGapA">1dp</item>
+        <item name="keyGapB">2dp</item>
+        <item name="keyGapC">0dp</item>
+        <item name="keyGapD">2dp</item>
+    </style>
+    <style name="KeyGap2">
+        <item name="keyGapH">2dp</item>
+        <item name="keyGapA">2dp</item>
+        <item name="keyGapB">3dp</item>
+        <item name="keyGapC">1dp</item>
+        <item name="keyGapD">3dp</item>
+    </style>
+    <style name="KeyGap3">
+        <item name="keyGapH">3dp</item>
+        <item name="keyGapA">3dp</item>
+        <item name="keyGapB">4dp</item>
+        <item name="keyGapC">2dp</item>
+        <item name="keyGapD">4dp</item>
+    </style>
+    <style name="KeyGap4">
+        <item name="keyGapH">4dp</item>
+        <item name="keyGapA">4dp</item>
+        <item name="keyGapB">5dp</item>
+        <item name="keyGapC">3dp</item>
+        <item name="keyGapD">5dp</item>
+    </style>
+
+    <!-- Accent overlays, applied on top of a theme. They only change the pressed-key colour. -->
+    <style name="AccentBlue"><item name="keyPressed">@color/accent_blue_pressed</item></style>
+    <style name="AccentGreen"><item name="keyPressed">@color/accent_green_pressed</item></style>
+    <style name="AccentPink"><item name="keyPressed">@color/accent_pink_pressed</item></style>
+    <style name="AccentOrange"><item name="keyPressed">@color/accent_orange_pressed</item></style>
+    <style name="AccentPurple"><item name="keyPressed">@color/accent_purple_pressed</item></style>
+    <style name="AccentYellow"><item name="keyPressed">@color/accent_yellow_pressed</item></style>
+</resources>

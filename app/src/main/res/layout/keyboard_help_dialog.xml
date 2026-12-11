@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ This file is part of HelaBasa.
+  ~ HelaBasa is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, version 3. See <https://www.gnu.org/licenses/>.
+  ~ Written for HelaBasa.
+  -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialog_card"
+    android:orientation="vertical"
+    android:paddingHorizontal="36dp"
+    android:paddingVertical="32dp">
+
+    <TextView
+        android:id="@+id/keyboard_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:textColor="@color/light_1"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        tools:text="@string/wijesekara" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center_horizontal"
+        android:text="@string/keyboard_help"
+        android:textColor="@color/light_2"
+        android:textSize="14sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="16dp"
+        android:background="?foreground_2" />
+
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null"
+        android:scrollbars="none" />
+
+    <Button
+        android:id="@+id/dialog_close"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/dialog_button"
+        android:minWidth="120dp"
+        android:text="@string/dialog_exit"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+</LinearLayout>

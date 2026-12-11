@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">HelaBasa</string>
+    <string name="app_name_si">හෙලබස</string>
+    <string name="enable_help_step_2">2. එහි \'%s\' නමින් ඇති යතුරු පුවරුව සක්‍රිය කරන්න.</string>
+    <string name="info">විස්තර</string>
+    <string name="description_text">නිදහස් සිංහල යතුරු පුවරුව</string>
+    <string name="foss_text">මෙය නිදහස් සහ විවෘත මෘදුකාංගයකි.</string>
+    <string name="source_label">මූලාශ්‍රය:</string>
+    <string name="license_label">බලපත්‍රය:</string>
+    <string name="wijesekara">විජේසේකර</string>
+    <string name="singlish">සිංග්‍රීසි</string>
+    <string name="keyboard_help">යතුරු පුවරු සහය</string>
+    <string name="source_link_text">මුල් ව්‍යාපෘතිය: සිතකුරු (codeberg.org/sinhala/sithakuru)</string>
+    <string name="license_link_text">GNU General Public License v3.0 only</string>
+    <string name="source_link_url">https://codeberg.org/sinhala/sithakuru</string>
+    <string name="license_link_url">https://www.gnu.org/licenses/gpl-3.0.txt</string>
+    <string name="license_notice">This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, version 3.\n\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.\n\nYou should have received a copy of the GNU General Public License along with this program. If not, see &lt;https://www.gnu.org/licenses/&gt;. </string>
+    <string name="dialog_exit">වසන්න</string>
+
+
+    <!-- v1.3.0 settings -->
+    <string name="theme_label">තේමාව</string>
+    <string name="accent_label">විශේෂ වර්ණය</string>
+    <string name="one_handed_label">එක් අතින් භාවිතය</string>
+    <string name="emoji_hint">ඉමෝජි සඳහා ඉහළ තීරුවේ 😀 ඔබන්න; එහි 🔍 මගින් සොයන්න. මෑතදී භාවිත කළ ඒවා පළමු ටැබයේත්, යතුරු ඉහළ පේළියකත් පෙන්වයි (තීරුව සඟවා ඇත්නම් \"#!\" යතුර දිගු වේලාවක් ඔබන්න).</string>
+    <string name="privacy_header">පෞද්ගලිකත්වය</string>
+    <string name="privacy_note">මෙම යෙදුමට අන්තර්ජාල අවසරයක් නැත. ඔබ ලියන දේ කිසිවිටෙක උපාංගයෙන් පිටතට නොයයි, ලිවීමේ ඉතිහාසයක් ද සුරකින්නේ නැත. ක්ලිප්බෝඩ් ඉතිහාසය මතකයේ පමණක් තබන අතර, ඔබ පින් කළ ඒවා සහ (ඔබ අවසර දුන්නොත්) මෑත ඉමෝජි පමණක් උපාංගයේ සුරකී.</string>
+    <string name="english_credential">මුරපද, ඊමේල්, වෙබ් ලිපින ක්ෂේත්‍රවල English යතුරු පුවරුව</string>
+    <string name="secure_window">තිරපිටපත් හා තිර පටිගත කිරීම් වලින් යතුරු පුවරුව සඟවන්න</string>
+    <string name="backup_header">සැකසුම් උපස්ථය</string>
+    <string name="backup_note">සැකසුම් පමණක් ගොනුවකට සුරකී (ඔබ ලියූ දෙයක් නොවේ).</string>
+    <string name="export_settings">සැකසුම් අපනයනය</string>
+    <string name="import_settings">සැකසුම් ආනයනය</string>
+    <string name="export_done">සැකසුම් සුරැකිණි.</string>
+    <string name="import_done">සැකසුම් ආනයනය කෙරිණි.</string>
+    <string name="import_failed">මෙය වලංගු හෙලබස සැකසුම් ගොනුවක් නොවේ.</string>
+
+    <string-array name="theme_options">
+        <item>පද්ධතිය අනුව</item>
+        <item>ආලෝක</item>
+        <item>අඳුරු</item>
+        <item>කළු (AMOLED)</item>
+    </string-array>
+    <string-array name="one_handed_options">
+        <item>අක්‍රිය</item>
+        <item>වම් පසට</item>
+        <item>දකුණු පසට</item>
+    </string-array>
+    <string name="show_toolbar">ඉහළ මෙවලම් තීරුව (ක්ලිප්බෝඩ්, ඉමෝජි)</string>
+    <string name="clipboard_history">ක්ලිප්බෝඩ් ඉතිහාසය</string>
+    <string name="clipboard_empty">පිටපත් කළ දෙයක් නැත</string>
+    <string name="clipboard_clear">පින් නොකළ ඒවා මකන්න</string>
+    <string name="filled_keys">නවීන පෙනුම (පුරවන ලද, වටකුරු යතුරු)</string>
+    <string name="emoji_search_hint">ඉමෝජි සොයන්න (English වචන)</string>
+    <string name="recent_emoji">මෑතදී භාවිත කළ ඉමෝජි මතක තබා ගැනීම (ඉමෝජි පමණක්, උපාංගයේම)</string>
+    <string name="emoji_recent_empty">මෑතදී භාවිත කළ ඉමෝජි නැත</string>
+    <string name="menu_settings">සැකසුම්</string>
+    <string name="menu_switch_keyboard">යතුරු පුවරුව මාරු කරන්න</string>
+    <string name="settings_subtitle">සරල, පෞද්ගලිකත්වය රකින සිංහල යතුරු පුවරුව</string>
+    <string name="number_row_always">අංක පේළිය සැමවිටම පෙන්වන්න</string>
+    <string name="number_row_hint">අක්‍රිය කළහොත් අංක පේළිය සඟවා, සංකේත පිටුවේ (#!) පමණක් පෙන්වයි. විජේසේකර යතුරු පුවරුවේ එම පේළියේ අකුරු ඇති නිසා එය සැමවිටම පෙනේ.</string>
+    <string name="recent_emoji_row">මෑතදී භාවිත කළ ඉමෝජි පේළිය (යතුරු ඉහළින්)</string>
+    <string name="cat_layouts">යතුරු පුවරු මාදිළි</string>
+    <string name="cat_layouts_sub">English, විජේසේකර, සිංග්‍රීසි</string>
+    <string name="cat_appearance">පෙනුම</string>
+    <string name="cat_appearance_sub">තේමාව, වර්ණ, උස, අකුරු ප්‍රමාණය</string>
+    <string name="cat_typing">යතුරු හැසිරීම</string>
+    <string name="cat_typing_sub">අංක පේළිය, ඇදීම සහ ටයිප් කිරීමේ විකල්ප</string>
+    <string name="cat_extras">මෙවලම් තීරුව, ඉමෝජි, ක්ලිප්බෝඩ්</string>
+    <string name="cat_extras_sub">ඉහළ තීරුව, මෑත ඉමෝජි, ක්ලිප්බෝඩ් ඉතිහාසය</string>
+    <string name="cat_privacy_sub">මුරපද ක්ෂේත්‍ර, තිරපිටපත්</string>
+    <string name="cat_backup_sub">ගොනුවකට සුරකින්න / ආපසු ගන්න</string>
+    <string name="cat_language">භාෂාව</string>
+    <string name="cat_language_sub">සිංහල / English</string>
+    <string name="cat_help_sub">යතුරු සැකැස්ම බලන්න</string>
+    <string name="app_language_label">යෙදුමේ භාෂාව</string>
+    <string name="app_language_note">මෙම සැකසුම් පිටුවේ භාෂාව පමණක් වෙනස් වේ.</string>
+    <string name="key_borders">යතුරු මායිම්</string>
+    <string name="sinhala_labels">සිංහල යතුරු (විජේසේකර)</string>
+    <string name="height_label">උස</string>
+    <string name="text_size_label">අකුරුවල ප්‍රමාණය</string>
+    <string name="swipe_erase">ඇදගෙන යාමෙන් මැකීම</string>
+    <string name="swipe_cursor">ඇදගෙන යාමෙන් ලියන තැන වෙනස් කිරීම</string>
+    <string name="enable_title">හෙලබස සක්‍රිය කර නැත.</string>
+    <string name="enable_step_1">1. ඔබගේ දුරකතනයේ යතුරු පුවරු සැකසුම් වෙත පිවිසීම සඳහා පහත බොත්තම මත ඔබන්න.</string>
+    <string name="enable_note">එහිදී අනතුරු ඇඟවීමි ලැබේ නම් ඒවා කියවන්න. \'හෙලබස\' සක්‍රිය කිරීමට අවශ්‍ය නම්, ඒවායේ \'OK\' හෝ \'හරි\' ලෙස දැක්වෙන බොත්තම් ඔබන්න.</string>
+    <string name="enable_step_3">3. එම සැකසුම් පිටුවෙන් ඉවත් වීම සඳහා දුරකතනයේ පෙර/ආපසු බොත්තම ඔබන්න.</string>
+    <string name="enable_button_text">යතුරු පුවරු සැකසුම් වෙත යන්න</string>
+    <string name="select_title">හෙලබස සක්‍රිය කර ඇත, නමුත් තෝරා නැත.</string>
+    <string name="select_step_1">1. යතුරු පුවරු ලැයිස්තුව විවෘත කිරීම සඳහා පහත බොත්තම මත ඔබන්න.</string>
+    <string name="select_step_2">2. එම ලැයිස්තුවේ ඇති \'HelaBasa\' යන වචනය මත ඔබන්න.</string>
+    <string name="select_button_text">යතුරු පුවරු ලැයිස්තුව විවෘත කරන්න</string>
+    <string-array name="language_options">
+        <item>සිංහල</item>
+        <item>English</item>
+        <item>පද්ධතිය අනුව</item>
+    </string-array>
+
+    <string name="keyboard_theme_label">යතුරු පුවරුවේ වර්ණ තේමාව</string>
+    <string name="custom_colors_button">වර්ණ තෝරන්න</string>
+    <string name="custom_colors_title">අභිරුචි වර්ණ</string>
+    <string name="custom_top">ඉහළ වර්ණය (#RRGGBB)</string>
+    <string name="custom_bottom">පහළ වර්ණය (#RRGGBB)</string>
+    <string name="invalid_color">වර්ණ කේතය වැරදියි. උදා: #1A2B3C</string>
+    <string-array name="keyboard_theme_options">
+        <item>සම්මත (ඉහත තේමාව)</item>
+        <item>සාගරය</item>
+        <item>හිරු බැසීම</item>
+        <item>වනය</item>
+        <item>රාජකීය දම්</item>
+        <item>රෝස</item>
+        <item>ලා කොළ</item>
+        <item>මධ්‍යම රාත්‍රිය</item>
+        <item>අහස</item>
+        <item>කැන්ඩි</item>
+        <item>ගින්න</item>
+        <item>ලැවෙන්ඩර්</item>
+        <item>අළු</item>
+        <item>අභිරුචි වර්ණ</item>
+    </string-array>
+    <string name="background_label">පසුබිම් පින්තූරය</string>
+    <string name="background_none">පින්තූරයක් තෝරා නැත</string>
+    <string name="background_set">ඔබේ පින්තූරය භාවිත වේ (උපාංගයේම පමණක් තබයි)</string>
+    <string name="background_choose">පින්තූරයක් තෝරන්න</string>
+    <string name="background_remove">පින්තූරය ඉවත් කරන්න</string>
+    <string name="background_dim">අඳුරු කිරීම (අකුරු පැහැදිලි වීමට)</string>
+    <string name="background_failed">මෙම පින්තූරය කියවීමට නොහැකි විය.</string>
+    <string name="key_gap_label">යතුරු අතර පරතරය</string>
+    <string-array name="key_gap_options">
+        <item>නැත</item>
+        <item>කුඩා</item>
+        <item>මධ්‍යම</item>
+        <item>විශාල</item>
+        <item>ඉතා විශාල</item>
+    </string-array>
+    <string name="clip_pin">පින් කරන්න</string>
+    <string name="clip_unpin">පින් ඉවත් කරන්න</string>
+    <string name="clip_delete">මකන්න</string>
+</resources>

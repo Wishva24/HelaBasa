@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ This file is part of HelaBasa.
+  ~ HelaBasa is based on Sithakuru (Copyright (C) 2021 Kasun) and other GPL-3.0 projects, see README.md.
+  ~
+  ~ HelaBasa is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, version 3.
+  ~
+  ~ HelaBasa is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with HelaBasa.  If not, see <https://www.gnu.org/licenses/>.
+  ~
+  -->
+
+<resources>
+    <color name="light_1">#D9D9D9</color>
+    <color name="light_2">#a6a6a6</color>
+    <color name="night_1">#262626</color>
+    <color name="night_2">#595959</color>
+
+    <color name="blue">#3956aa</color>
+    <color name="yellow">#dfc540</color>
+
+    <color name="black">#000000</color>
+
+    <!-- Soft 3D key style: page, key face, lower edge, top edge, pressed key -->
+    <color name="soft_light_bg">#E3E7EE</color>
+    <color name="soft_light_key">#F4F6FA</color>
+    <color name="soft_light_edge">#BCC4D2</color>
+    <color name="soft_light_top">#FFFFFF</color>
+    <color name="soft_light_pressed">#CFD5E0</color>
+    <color name="soft_night_bg">#1A1D26</color>
+    <color name="soft_night_key">#2B303C</color>
+    <color name="soft_night_edge">#0F1117</color>
+    <color name="soft_night_top">#3C4252</color>
+    <color name="soft_night_pressed">#20242E</color>
+    <color name="soft_black_bg">#000000</color>
+    <color name="soft_black_key">#1B1B1B</color>
+    <color name="soft_black_edge">#0B0B0B</color>
+    <color name="soft_black_top">#2E2E2E</color>
+    <color name="soft_black_pressed">#101010</color>
+    <color name="amoled_2">#2e2e2e</color>
+
+    <!-- Accent presets: opaque swatch colour + translucent pressed-key colour -->
+    <color name="accent_blue">#4c6fd8</color>
+    <color name="accent_green">#3fa968</color>
+    <color name="accent_pink">#d6457f</color>
+    <color name="accent_orange">#e8892b</color>
+    <color name="accent_purple">#8f5bd1</color>
+    <color name="accent_yellow">#dfc540</color>
+    <color name="accent_blue_pressed">#994c6fd8</color>
+    <color name="accent_green_pressed">#993fa968</color>
+    <color name="accent_pink_pressed">#99d6457f</color>
+    <color name="accent_orange_pressed">#99e8892b</color>
+    <color name="accent_purple_pressed">#998f5bd1</color>
+    <color name="accent_yellow_pressed">#99dfc540</color>
+
+    <!-- colour / gradient themes -->
+    <color name="glassdark_keyfill">#2EFFFFFF</color>
+    <color name="glassdark_keyedge">#40000000</color>
+    <color name="glassdark_border">#1AFFFFFF</color>
+    <color name="glassdark_keypressed">#66FFFFFF</color>
+    <color name="glassdark_foreground_2">#33FFFFFF</color>
+    <color name="glasslight_keyfill">#66FFFFFF</color>
+    <color name="glasslight_keyedge">#26000000</color>
+    <color name="glasslight_border">#14000000</color>
+    <color name="glasslight_keypressed">#40000000</color>
+    <color name="glasslight_foreground_2">#33000000</color>
+</resources>
