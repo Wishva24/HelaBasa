@@ -1,0 +1,24 @@
+HelaBasa is a free, open-source Sinhala keyboard that keeps your typing private. It is released under the GPL-3.0 and is based on Sithakuru.
+
+## Typing
+- Singlish, Wijesekara and English layouts, switched with one tap
+- Sinhala letters can be shown on the Wijesekara keys
+- Swipe on the space row to move the cursor; optional swipe to erase
+- The number row can stay visible or move to the symbols page
+
+## Look
+- Light, dark, pure black or follow the phone
+- Colour and gradient themes, or your own two colours
+- Your own picture as the keyboard background
+- Key size, text size, gap between keys and one-handed mode
+
+## Toolbar
+- Language buttons, emoji, clipboard and settings in one bar
+- Full emoji set in standard order, with search and a recent row
+- Clipboard history with pins and a long-press menu
+
+## Privacy
+- No internet permission and no typing history
+- Password, e-mail and web-address fields switch to English
+- Optional: hide the keyboard from screenshots
+- Settings back up to a local file you choose

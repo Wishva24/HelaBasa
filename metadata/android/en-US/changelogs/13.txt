@@ -1,0 +1,23 @@
+• Themes: follow system, light, dark or pure black (AMOLED), plus accent colours
+• Emoji panel (long-press the "#!" key) - no recent-emoji history is kept
+• One-handed mode (left or right)
+• Soft 3D key style, language buttons and a settings button in the top bar
+• Emoji panel with search and flags (uses the phone's own emoji font)
+• Privacy: English layout in password / e-mail / web-address fields, optional hiding of the keyboard from screenshots, typing context cleared when a field closes
+• Back up and restore settings to a local file
+• Top toolbar with clipboard history (pin, select, delete) and emoji button; clipboard history is kept in memory only, only pinned clips are saved
+• Icon-style toolbar, emoji tabs with a recent-emoji list (emoji only, can be turned off)
+- Full emoji set in the standard Android order (people, families, flags and more), with search
+- Language buttons on the left of the top bar; settings moved into the three-dot menu
+- New settings page: clean card design, follows light/dark
+- Number row can be moved to the symbols page
+- Language buttons show two letters
+- Recent emoji row in the emoji panel (can be switched off)
+- New app icon; code package renamed to helabasa
+- Settings grouped into sub-menus; settings language: Sinhala or English
+- Recent emoji row also shows above the letter keys; emoji slightly smaller
+- Choosing a language from the emoji panel returns to the letters
+- Drag-to-erase is off by default
+- Colour and gradient themes, custom colours and a background picture
+- Key gap setting
+- New Sinhala typing engine (Singlish and Wijesekara), written for HelaBasa. Singlish spellings changed, see the help list in settings
